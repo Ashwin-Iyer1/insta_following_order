@@ -2,9 +2,7 @@
 
 A local snapshot explorer for Instagram account exports. Search and sort a list, compare two snapshots, inspect data quality, and export the current view as CSV or normalized JSON. No login, server, analytics, or upload is involved.
 
-![Following Atlas with fictional comparison data](docs/atlas.png)
-
-[Open the viewer](https://ashwin-iyer1.github.io/insta_following_order/) or run locally:
+Run locally:
 
 ```sh
 python -m http.server 8832 --bind 127.0.0.1
